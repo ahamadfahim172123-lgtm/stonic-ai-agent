@@ -1,26 +1,79 @@
 # Stonic AI Agent
 
-A responsive React + Vite frontend prototype for a futuristic personal AI agent dashboard.
+A responsive, modular React + Vite frontend prototype for a futuristic personal AI agent workspace.
 
-## Features
-- Responsive desktop and mobile dashboard
-- Interactive workspace panels for Memory, Skills, Character, Settings and Gallery
-- CSS holographic agent illustration and animated globe concept
-- Voice assistant interface demo
-- Session-only notes and demo chat interface
-- Visual Hub preview tiles
+## Included modules
+
+- Overview dashboard with responsive navigation
+- Agent hero / hologram illustration
+- Globe visualization concept and workspace briefing
+- Chat panel with a local demo reply engine and browser-persisted history
+- Voice input using the browser Speech Recognition API where supported
+- Speech output using the browser Speech Synthesis API
+- Notes and Memory Vault stored in localStorage
+- Skills catalog with available and planned capability states
+- Character and Gallery integration placeholders
+- Settings for compact layout, sound preference, and accent theme
+- Responsive phone, tablet, and desktop layouts
+
+## Project structure
+
+```text
+src/
+  App.jsx
+  main.jsx
+  components/
+    Topbar.jsx
+    Sidebar.jsx
+    GlobePanel.jsx
+    AgentHero.jsx
+    ChatPanel.jsx
+    VoicePanel.jsx
+    NotesPanel.jsx
+    MemoryPanel.jsx
+    SkillsPanel.jsx
+    SettingsPanel.jsx
+  services/
+    api.js
+    chatEngine.js
+    config.js
+    events.js
+    format.js
+    memory.js
+    notes.js
+    skills.js
+    storage.js
+    validation.js
+    voice.js
+  styles/
+    tokens.css
+    theme.css
+    layout.css
+    components.css
+    responsive.css
+  styles.css
+index.html
+package.json
+```
 
 ## Run locally
+
+Requires Node.js 18 or newer.
+
 ```bash
 npm install
 npm run dev
 ```
 
 ## Production build
+
 ```bash
 npm run build
 npm run preview
 ```
 
-## Important
-This repository contains a frontend prototype. Real AI responses, speech recognition, persistent memory, live news, image generation and external integrations require backend services and API credentials. The current chat, voice and notes interactions are demo/session-only.
+## Backend and AI integration
+
+The current repository is a frontend prototype, not a fully deployed AI agent. The chat engine uses local demo replies. Live model responses require a secure backend and an AI provider. Do not put private API keys in browser code. The API service expects a `VITE_API_BASE_URL` environment variable for a backend endpoint.
+
+Live web research, generated images, cloud-synced memory, task automation, and device control are not connected. Browser voice features depend on browser support and user permissions. Local notes, preferences, chat history, and manually saved memory use browser localStorage.

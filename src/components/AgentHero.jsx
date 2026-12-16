@@ -1,6 +1,6 @@
 import { Suspense, useRef } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
-import { Float, ContactShadows, Environment, Sparkles, MeshReflectorMaterial } from '@react-three/drei';
+import { Float, ContactShadows, Environment, Sparkles, MeshReflectorMaterial, OrbitControls } from '@react-three/drei';
 import { Activity, ArrowUpRight, Cpu, ShieldCheck, Sparkles as SparkIcon } from 'lucide-react';
 import * as THREE from 'three';
 
@@ -76,6 +76,7 @@ function AgentScene() {
       <MeshReflectorMaterial blur={[180, 70]} resolution={256} mixBlur={1} mixStrength={0.55} roughness={0.9} depthScale={0.5} minDepthThreshold={0.4} maxDepthThreshold={1.4} color="#0b2639" metalness={0.5} mirror={0.45} />
     </mesh>
     <Environment preset="city" />
+    <OrbitControls enablePan={false} enableZoom={false} minPolarAngle={Math.PI * 0.36} maxPolarAngle={Math.PI * 0.64} rotateSpeed={0.55} />
   </>;
 }
 

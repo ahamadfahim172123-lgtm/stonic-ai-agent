@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Games",
+  "Description": "Stonic AI Agent - Unreal Engine C++ real-time 3D prototype",
+  "Modules": [
+    { "Name": "StonicAgentUE", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}

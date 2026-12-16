@@ -5,7 +5,7 @@ A responsive, modular React + Vite frontend prototype for a futuristic personal 
 ## Included modules
 
 - Overview dashboard with responsive navigation
-- Agent hero / hologram illustration
+- Interactive 3D android agent with metallic materials, emissive eyes, animated hover, orbital halo, lighting, reflections, particles, and mouse/touch orbit controls
 - Interactive Three.js 3D globe with orbital rings and drag controls (visual simulation, not a live map)
 - Animated holographic agent hero and workspace briefing
 - Chat panel with a local demo reply engine and browser-persisted history

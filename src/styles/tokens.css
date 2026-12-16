@@ -1,0 +1,1 @@
+:root{--bg:#070b14;--panel:#101a2a;--text:#eaf3ff;--muted:#8190a8;--cyan:#66e5ff;--line:rgba(138,180,220,.15);--radius:16px;--shadow:0 18px 55px #0003}:root[data-accent="violet"]{--cyan:#a98bff}:root[data-accent="green"]{--cyan:#70e5b0}.compact-ui .glass{padding:12px}

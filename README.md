@@ -6,7 +6,8 @@ A responsive, modular React + Vite frontend prototype for a futuristic personal 
 
 - Overview dashboard with responsive navigation
 - Agent hero / hologram illustration
-- Globe visualization concept and workspace briefing
+- Interactive Three.js 3D globe with orbital rings and drag controls (visual simulation, not a live map)
+- Animated holographic agent hero and workspace briefing
 - Chat panel with a local demo reply engine and browser-persisted history
 - Voice input using the browser Speech Recognition API where supported
 - Speech output using the browser Speech Synthesis API
@@ -15,6 +16,8 @@ A responsive, modular React + Vite frontend prototype for a futuristic personal 
 - Character and Gallery integration placeholders
 - Settings for compact layout, sound preference, and accent theme
 - Responsive phone, tablet, and desktop layouts
+- Persistent cyan, violet, and green accent themes
+- `Ctrl + K` / `Cmd + K` keyboard shortcut to focus workspace search
 
 ## Project structure
 

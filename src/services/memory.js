@@ -1,0 +1,1 @@
+const KEY='stonic.memory.v1';export function readMemory(){try{const value=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(value)?value:[]}catch{return []}}export function writeMemory(items){try{localStorage.setItem(KEY,JSON.stringify(items.slice(0,100)))}catch(error){console.warn('Memory could not be saved',error)}}

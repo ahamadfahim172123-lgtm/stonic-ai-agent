@@ -133,3 +133,13 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 }
 @media(max-width:380px){.app-shell{padding-inline:11px}.welcome-row h1{font-size:27px}.hero-card{min-height:365px}.hero-copy{width:82%}.holo-stage{right:-12%;width:80%}.brand small{display:none}.top-actions{gap:2px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Interactive 3D globe */
+.globe-3d{isolation:isolate;cursor:grab}
+.globe-3d:active{cursor:grabbing}
+.globe-3d canvas{display:block;width:100%!important;height:100%!important;touch-action:pan-y}
+.globe-orbit-label{position:absolute;right:4px;bottom:9px;z-index:2;font:8px 'DM Mono',monospace;letter-spacing:1px;color:#86dff0;background:#071827aa;border:1px solid #58d9ef33;border-radius:20px;padding:5px 8px;pointer-events:none}
+.globe-orbit-label i{display:inline-block;width:5px;height:5px;border-radius:50%;background:#64e7b3;box-shadow:0 0 8px #64e7b3;margin-right:5px}
+.globe-fallback{width:105px;height:105px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#5ad8ef,#12618b 45%,#04101e 80%);box-shadow:0 0 40px #24bfe966}
+.online-line{display:flex;justify-content:center;align-items:center;gap:5px}

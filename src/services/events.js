@@ -1,0 +1,1 @@
+export const APP_EVENTS={NAVIGATE:'stonic:navigate',NOTICE:'stonic:notice'};export function emit(name,detail={}){window.dispatchEvent(new CustomEvent(name,{detail}))}export function subscribe(name,callback){window.addEventListener(name,callback);return()=>window.removeEventListener(name,callback)}

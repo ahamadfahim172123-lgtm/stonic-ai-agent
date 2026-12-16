@@ -1,0 +1,1 @@
+const KEY='stonic.notes.v1';export function loadNotes(){try{return localStorage.getItem(KEY)||''}catch{return ''}}export function saveNotes(text){try{localStorage.setItem(KEY,String(text))}catch(error){console.warn('Notes could not be saved',error)}}

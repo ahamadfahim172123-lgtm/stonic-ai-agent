@@ -1,0 +1,4 @@
+import { Search, Sparkles, CircleHelp, Moon } from 'lucide-react';
+export default function Topbar({ status = 'Agent ready' }) {
+  return <header className="topbar"><div className="brand"><div className="brand-mark"><Sparkles size={19}/></div><div><b>STONIC <span>AI</span></b><small>Your intelligent workspace</small></div></div><label className="top-search"><Search size={16}/><input aria-label="Search workspace" placeholder="Search your workspace..." /></label><div className="top-actions"><span className="status-pill"><i/>{status}</span><button className="icon-btn" aria-label="Theme"><Moon size={17}/></button><button className="icon-btn" aria-label="Help"><CircleHelp size={17}/></button><div className="avatar">F</div></div></header>;
+}
